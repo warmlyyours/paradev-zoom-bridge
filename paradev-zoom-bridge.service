@@ -1,0 +1,17 @@
+[Unit]
+Description=ParaDev automation updates in Zoom Team Chat
+After=network-online.target
+
+[Service]
+Type=simple
+WorkingDirectory=%h/Projects/paradev-zoom-bridge
+Environment=PATH=%h/.paradev/bin:/usr/local/bin:/usr/bin:/bin
+ExecStart=/usr/bin/python3 -u bridge.py serve
+Restart=on-failure
+RestartSec=15
+UMask=0077
+NoNewPrivileges=yes
+PrivateTmp=yes
+
+[Install]
+WantedBy=default.target

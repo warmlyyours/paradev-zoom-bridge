@@ -1,0 +1,16 @@
+{
+  "owner": "00000000-0000-4000-8000-000000000001",
+  "host": "local-host-id",
+  "chat_workspace": "00000000-0000-4000-8000-000000000002",
+  "port": 8743,
+  "routes": [
+    {
+      "id": "00000000-0000-4000-8000-000000000003",
+      "name": "Daily checks",
+      "host": "local-host-id",
+      "workspace": null,
+      "timezone": "UTC",
+      "continued": false
+    }
+  ]
+}

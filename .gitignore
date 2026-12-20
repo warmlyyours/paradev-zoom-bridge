@@ -1,0 +1,9 @@
+__pycache__/
+*.sqlite*
+.venv/
+.env*
+*.env
+settings.json
+pairing.json
+*.pem
+.DS_Store
